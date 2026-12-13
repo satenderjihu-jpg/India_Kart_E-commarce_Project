@@ -71,7 +71,7 @@ insights.
 **💡 Business Insights & Recommendations**
 
 
-- 1.	My First recommendation would be that E-commerce should focus on Delivering good Packaging product and check Quality issue with customers ‘s preference on right time and date that can reduce return orders or cancel orders 
+1.	My First recommendation would be that E-commerce should focus on Delivering good Packaging product and check Quality issue with customers ‘s preference on right time and date that can reduce return orders or cancel orders 
 
 2.	Convence New customer to Buy its premium segment Because premium has only highest revenue generator segment
 
