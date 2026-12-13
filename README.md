@@ -70,12 +70,12 @@ insights.
 
 **💡 Business Insights & Recommendations**
 
-The analysis aims to identify:
-- Revenue trends and seasonal sales patterns.
-- High-performing and low-performing categories.
-- Customer purchasing patterns.
-- Products and categories with higher return rates.
-- Inventory and operational improvement opportunities.
+
+- 1.	My First recommendation would be that E-commerce should focus on Delivering good Packaging product and check Quality issue with customers ‘s preference on right time and date that can reduce return orders or cancel orders 
+
+2.	Convence New customer to Buy its premium segment Because premium has only highest revenue generator segment
+
+3.	For the lowest revenue generator apply seasonal wise some discount or some deal of any festivals or winter seasons Products and categories with higher return rates.Inventory and operational improvement opportunities.
 - 
 
 👨‍💻 Author
